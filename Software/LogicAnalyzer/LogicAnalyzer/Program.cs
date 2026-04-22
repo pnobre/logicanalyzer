@@ -1,6 +1,4 @@
 using Avalonia;
-using Avalonia.Controls;
-using Avalonia.Controls.ApplicationLifetimes;
 using System;
 
 namespace LogicAnalyzer
@@ -8,7 +6,7 @@ namespace LogicAnalyzer
 
 
     //TODO DOC:
-    //1-Limitaciones multicapture (tipo de trigger, tamaño trigger, preview captura, etc)
+    //1-Limitaciones multicapture (tipo de trigger, tamaï¿½o trigger, preview captura, etc)
     //2-Nuevo sistema de buses para analizadores
     //3-Nuevo analizador paralelo
 

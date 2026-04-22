@@ -17,21 +17,17 @@ using MsBox.Avalonia;
 using Newtonsoft.Json;
 using SharedDriver;
 using SigrokDecoderBridge;
-using SkiaSharp;
 using System;
 using System.Collections.Generic;
-using System.ComponentModel;
 using System.Diagnostics;
 using System.IO;
 using System.IO.Ports;
 using System.Linq;
-using System.Net.WebSockets;
-using System.Reflection;
 using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
-using static System.Net.Mime.MediaTypeNames;
+using AvaloniaEdit.Utils;
 
 namespace LogicAnalyzer
 {
